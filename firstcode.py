@@ -1,0 +1,2 @@
+print("alaukik")
+print("nidhi")
